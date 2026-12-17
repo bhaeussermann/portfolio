@@ -8,28 +8,28 @@
         "type": "item",
         "title": "API",
         "description": "A RESTful API, implemented in Node.js using Express, providing CRUD functionality for managing employee details in a PostgreSQL database.",
-        "appUrl": "https://northwind-api.onrender.com/swagger",
+        "appUrl": "https://northwind-api-pi.vercel.app/swagger",
         "repoUrl": "https://github.com/bhaeussermann/northwind-api"
       },
       {
         "type": "item",
         "title": "App (Angular version)",
         "description": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Angular and the Angular Material UI component library.",
-        "appUrl": "https://angular-northwind.onrender.com",
+        "appUrl": "https://angular-northwind.vercel.app",
         "repoUrl": "https://github.com/bhaeussermann/angular-northwind"
       },
       {
         "type": "item",
         "title": "App (Vue.js version)",
         "description": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Vue.js and the Buefy UI component library.",
-        "appUrl": "https://vue-northwind.onrender.com",
+        "appUrl": "https://vue-northwind.vercel.app",
         "repoUrl": "https://github.com/bhaeussermann/vue-northwind"
       },
       {
         "type": "item",
         "title": "App (Svelte version)",
         "description": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Svelte and the Svelte Material UI component library.",
-        "appUrl": "https://svelte-northwind.onrender.com",
+        "appUrl": "https://svelte-northwind.vercel.app",
         "repoUrl": "https://github.com/bhaeussermann/svelte-northwind"
       },
       {
@@ -45,7 +45,7 @@
     "type": "item",
     "title": "CSS Layout Showcase",
     "description": "A simple ExpressJS app to showcase some of the modern CSS 3 layout features.",
-    "appUrl": "https://css-layout-showcase.onrender.com",
+    "appUrl": "https://css-layout-demo.vercel.app",
     "repoUrl": "https://github.com/bhaeussermann/css-layout-demo"
   },
   {
@@ -57,16 +57,9 @@
   },
   {
     "type": "item",
-    "title": "Elixir Naughts & Crosses",
-    "description": "A Naughts & Crosses (tic-tac-toe) app implemented in Elixir.",
-    "appUrl": "https://elixir-naughts-and-crosses.onrender.com",
-    "repoUrl": "https://github.com/bhaeussermann/elixir-naughts-and-crosses"
-  },
-  {
-    "type": "item",
     "title": "Duration Adder",
     "description": "A simple application implemented in Svelte for adding up hour-minute durations for filling in time sheets.",
-    "appUrl": "https://duration-adder.onrender.com",
+    "appUrl": "https://duration-adder-mu.vercel.app",
     "repoUrl": "https://github.com/bhaeussermann/duration-adder"
   },
   {
