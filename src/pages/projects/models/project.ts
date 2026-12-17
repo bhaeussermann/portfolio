@@ -4,7 +4,7 @@ export interface ProjectItem extends ProjectEntryBase {
   type: 'item';
   info: {
     title: string;
-    description: string;
+    descriptionHtml: string;
     appUrl: string;
     repoUrl: string;
   }
@@ -13,7 +13,7 @@ export interface ProjectItem extends ProjectEntryBase {
 export interface ProjectGroup extends ProjectEntryBase {
   type: 'group';
   title: string;
-  description: string;
+  descriptionHtml: string;
   entries: ProjectEntry[];
 }
 

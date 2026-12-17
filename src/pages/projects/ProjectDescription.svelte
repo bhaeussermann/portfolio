@@ -1,8 +1,8 @@
 <script lang="ts">
-  export let description: string;
+  export let descriptionHtml: string;
 </script>
 
-<div id="root">{description}</div>
+<div id="root">{@html descriptionHtml}</div>
 
 <style lang="scss">
   #root {
@@ -18,6 +18,7 @@
   }
 
   #root {
+    display: inline-block;
     padding: 8px;
     background-color: var(--item-description-background-color);
     border: solid;

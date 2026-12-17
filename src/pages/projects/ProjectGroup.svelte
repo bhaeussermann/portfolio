@@ -15,7 +15,7 @@
     <div class="expander" />
   </div>
   <div class="expandable-section">
-    <ProjectDescription description={projectGroup.description}></ProjectDescription>
+    <ProjectDescription descriptionHtml={projectGroup.descriptionHtml}></ProjectDescription>
     <div class="gap" />
     <ProjectList
       projectEntries={projectGroup.entries}

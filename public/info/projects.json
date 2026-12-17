@@ -2,40 +2,40 @@
   {
     "type": "group",
     "title": "Northwind App",
-    "description": "An application for managing employee details. I built the same application using a number of different Javascript frameworks. They all consume the same API implemented in Node.js.",
+    "descriptionHtml": "An application for managing employee details. I built the same application using a number of different Javascript frameworks. They all consume the same API implemented in Node.js.",
     "entries": [
       {
         "type": "item",
         "title": "API",
-        "description": "A RESTful API, implemented in Node.js using Express, providing CRUD functionality for managing employee details in a PostgreSQL database.",
+        "descriptionHtml": "A RESTful API, implemented in Node.js using Express, providing CRUD functionality for managing employee details in a PostgreSQL database.",
         "appUrl": "https://northwind-api-pi.vercel.app/swagger",
         "repoUrl": "https://github.com/bhaeussermann/northwind-api"
       },
       {
         "type": "item",
         "title": "App (Angular version)",
-        "description": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Angular and the Angular Material UI component library.",
+        "descriptionHtml": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Angular and the Angular Material UI component library.",
         "appUrl": "https://angular-northwind.vercel.app",
         "repoUrl": "https://github.com/bhaeussermann/angular-northwind"
       },
       {
         "type": "item",
         "title": "App (Vue.js version)",
-        "description": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Vue.js and the Buefy UI component library.",
+        "descriptionHtml": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Vue.js and the Buefy UI component library.",
         "appUrl": "https://vue-northwind.vercel.app",
         "repoUrl": "https://github.com/bhaeussermann/vue-northwind"
       },
       {
         "type": "item",
         "title": "App (Svelte version)",
-        "description": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Svelte and the Svelte Material UI component library.",
+        "descriptionHtml": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Svelte and the Svelte Material UI component library.",
         "appUrl": "https://svelte-northwind.vercel.app",
         "repoUrl": "https://github.com/bhaeussermann/svelte-northwind"
       },
       {
         "type": "item",
         "title": "App (Blazor version)",
-        "description": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Blazor and the Radzen component library.",
+        "descriptionHtml": "A simple CRUD application for managing employee details in a standard Northwind database. It is implemented in Blazor and the Radzen component library.",
         "appUrl": "https://blazor-northwind.azurewebsites.net",
         "repoUrl": "https://github.com/bhaeussermann/blazor-northwind"
       }
@@ -44,29 +44,43 @@
   {
     "type": "item",
     "title": "CSS Layout Showcase",
-    "description": "A simple ExpressJS app to showcase some of the modern CSS 3 layout features.",
+    "descriptionHtml": "A simple ExpressJS app to showcase some of the modern CSS 3 layout features.",
     "appUrl": "https://css-layout-demo.vercel.app",
     "repoUrl": "https://github.com/bhaeussermann/css-layout-demo"
   },
   {
     "type": "item",
     "title": "Visual Studio Extension: Scroll with Stationary Cursor",
-    "description": "A Visual Studio extension for having the cursor move along as you scroll in the text editor.",
+    "descriptionHtml": "A Visual Studio extension for having the cursor move along as you scroll in the text editor.",
     "appUrl": "https://marketplace.visualstudio.com/items?itemName=BernhardHaeussermann.ScrollWithStationaryCursorVS2022",
     "repoUrl": "https://github.com/bhaeussermann/scroll-with-stationary-cursor"
   },
   {
     "type": "item",
     "title": "Duration Adder",
-    "description": "A simple application implemented in Svelte for adding up hour-minute durations for filling in time sheets.",
+    "descriptionHtml": "A simple application implemented in Svelte for adding up hour-minute durations for filling in time sheets.",
     "appUrl": "https://duration-adder-mu.vercel.app",
     "repoUrl": "https://github.com/bhaeussermann/duration-adder"
   },
   {
     "type": "item",
     "title": "Weak Dictionary",
-    "description": "A .NET implementation of a dictionary that has weak references to its values. The dictionary automatically removes entries from itself as and when values get garbage collected.",
+    "descriptionHtml": "A <b>.NET implementation</b> of a dictionary that has weak references to its values. The dictionary automatically removes entries from itself as and when values get garbage collected.",
     "appUrl": "https://www.nuget.org/packages/BernhardHaus.Collections.WeakDictionary",
     "repoUrl": "https://github.com/bhaeussermann/weak-dictionary"
+  },
+  {
+    "type": "item",
+    "title": "Ultimate Tic Tac Toe",
+    "descriptionHtml": "An <a href=\"https://en.wikipedia.org/wiki/Ultimate_tic-tac-toe\" target=\"none\">Ultimate tic-tac-toe</a> app written in Go using the <a href=\"https://ebitengine.org\" target=\"none\">Ebitengine</a> game engine.",
+    "appUrl": "https://ultimate-tic-tac-toe-go.vercel.app",
+    "repoUrl": "https://github.com/bhaeussermann/UltimateTicTacToe"
+  },
+  {
+    "type": "item",
+    "title": "Semitruck",
+    "descriptionHtml": "A simple top-down driving game written in Go using the <a href=\"https://ebitengine.org\" target=\"none\">Ebitengine</a> game engine.",
+    "appUrl": "https://semitruck-game.vercel.app",
+    "repoUrl": "https://github.com/bhaeussermann/Semitruck"
   }
 ]

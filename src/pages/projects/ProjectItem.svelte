@@ -29,7 +29,7 @@
     <div class="expander" on:click={() => setExpanded(entryIndexPath, !projectItem.expanded)} />
   </div>
   <div class="expandable-section">
-    <ProjectDescription description={projectItem.info.description}></ProjectDescription>
+    <ProjectDescription descriptionHtml={projectItem.info.descriptionHtml}></ProjectDescription>
   </div>
 </div>
 
