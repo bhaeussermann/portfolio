@@ -5,6 +5,7 @@
 
   import { DisplayModeOption } from './common/display-mode-option';
   import { darkMode } from './common/stores';
+  import ExternalRedirect from './components/ExternalRedirect.svelte';
   import NavBar from './components/NavBar.svelte';
   import Home from './pages/home/Page.svelte';
   import Projects from './pages/projects/Page.svelte';
@@ -68,6 +69,12 @@
       <Route path="/" component={Home} />
       <Route path="/projects" component={Projects} />
       <Route path="/blog" component={Blog} />
+      <Route path="/semitruck">
+        <ExternalRedirect to="https://semitruck-game.vercel.app" />
+      </Route>
+      <Route path="/ultimate-tic-tac-toe">
+        <ExternalRedirect to="https://ultimate-tic-tac-toe-go.vercel.app" />
+      </Route>
       <Route component={NotFound} />
     </main>
   </div>
