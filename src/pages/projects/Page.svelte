@@ -36,7 +36,7 @@
             type: 'group',
             expanded: false,
             title: entry.title,
-            description: entry.description,
+            descriptionHtml: entry.descriptionHtml,
             entries: mapEntries(entry.entries)
           };
       });
